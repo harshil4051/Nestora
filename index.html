@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nestora</title>
+    <link rel="shortcut icon" href="./assets/image/nestora.svg" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/styles/style.css">
+    <link rel="stylesheet" href="./assets/styles/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <main class="home">
+
+<!-- Pre hero section  -->
+        <section id="primary-hero">
+            <div class="container">
+                <div class="primary-hero-container">
+                    <h1 class="h1">Discover Premium Residences in Landmark Homes</h1>
+                    <figure><img src="./assets/image/hero.svg" alt="hero image">
+                        <button class="global_button"><span>+</span>explore Properties</button>
+                    </figure>
+                </div>
+            </div>
+            <div class="hero_arrow_container"><a href="#secondary_hero"><img src="./assets/image/arrow.svg"
+                        alt="arrow"></a></div>
+        </section>
+
+<!-- Navabr  -->
+        <header class="text_white">
+            <div class="logo-container">
+                <a href="./index.html">
+                    <figure><img src="./assets/image/nestora.svg" alt="hero image">
+                    </figure>
+                </a>
+            </div>
+            <div class="hr">
+                <hr>
+                <span class="p-base">1997</span>
+            </div>
+            <nav id="nav-menu">
+                <ul>
+                    <li class="p-base"><a class="nav-link" href="./properties.html"> Properties</a></li>
+                    <li class="p-base"><a class="nav-link" href="./studio.html"> Studio</a></li>
+                    <li class="p-base"><a class="nav-link" href="#"> process</a></li>
+                    <a class="nav-link" href="./add_property.html"><button
+                            class="p-base global_button"><span>+</span>Add Property</button></a>
+                </ul>
+            </nav>
+            <button class="global_button" id="hamburger"><span>+</span>menu</button>
+        </header>
+<!-- Main Hero  -->
+        <section id="secondary_hero" class="secondary_hero_section text_white">
+            <div class="secondary_hero_container container">
+                <div class="header_wrapper">
+                    <button class="global_button"><span>+</span>explore Properties</button>
+                    <h2 class="h2-alt">Modern
+                        Homes. Prime Locations.</h2>
+                </div>
+                <div class="achievement">
+                    <p class="p-sm"><span class="block h2" data-target="99">0%</span>Customer satisfaction</p>
+                    <p class="p-sm"><span class="block h2" data-target="56">0+</span>Experience agents</p>
+                    <p class="p-sm"><span class="block h2" data-target="249">0</span>Total property sell</p>
+                </div>
+
+            </div>
+            <div class="video_wrapper"><video src="./assets/video/hero-video.mp4" autoplay></video>
+            </div>
+        </section>
+
+<!-- Discover Section  -->
+        <section class="discover_section">
+            <div class="container">
+                <div class="heading_wrapper">
+                    <h4 class="h4-alt">Discover stunning residential buildings and modern apartments designed for every
+                        lifestyle — whether you're buying, renting, or investing.</h4>
+                </div>
+                <div class="discover_section_content">
+                    <div>
+                        <figure><img src="./assets/image/discover.png" alt="discover"></figure>
+                        <div class="experience_card">
+                            <div>
+                                <h4 class="h4">25 Years</h4>
+                                <p class="p-sm">Of successful experience in trading</p>
+                                <img src="./assets/image/plus.svg" alt="plus Icon">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="explore_container">
+                        <button class="global_button"><span>+</span>explore Properties</button>
+                        <div class="explore_item">
+                            <div>
+                                <h6 class="h6">Sell</h6>
+                                <hr>
+                                <p class="p-sm">Speedily say has suitable disposal add boy.</p>
+                            </div>
+                            <div>
+                                <h6 class="h6">Buy</h6>
+                                <hr>
+                                <p class="p-sm">Passage its ten led removal Preference any astonished</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- Latest Property Section -->
+        <section class="latest_properties_section">
+            <div class="container">
+                <div class="header_wrapper">
+                    <h2 class="h1">Latest Properties</h2>
+                    <ul id="property-list" class="p-md text-black">
+                      <!-- property list by Js -->
+                    </ul>
+                    <button class="global_button"><span>+</span> explore all Projects</button>
+                </div>
+
+                <div id="property-display" class="property_container">
+                </div>
+            </div>
+        </section>
+
+ <!-- Property slider  -->
+        <section class="properties_slider">
+            <div class="container">
+                <div class="properties_slider_container">
+                    <div class="header_wrapper">
+                        <h2 class="h1">Mapped with Purpose, Built with Heart</h2>
+                    </div>
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <figure><img src="./assets/image/properties/propertie-1.png" alt="Slide 1" /></figure>
+                                <div class="swiper_header">
+                                    <h2 class="h2">Los Angeles</h2>
+                                    <button class="p-base global_button"><span>+</span>Explore Project</button>
+                                </div>
+                                <span class="plus_icon"><img src="./assets/image/plus.svg" alt="plus icon"></span>
+                            </div>
+                            <div class="swiper-slide">
+                                <figure><img src="./assets/image/properties/propertie-2.svg" alt="Slide 2" /></figure>
+                                <div class="swiper_header">
+                                    <h2 class="h2">New York</h2>
+                                    <button class="p-base global_button"><span>+</span>Explore Project</button>
+                                </div>
+                                <span class="plus_icon"><img src="./assets/image/plus.svg" alt="plus icon"></span>
+                            </div>
+                            <div class="swiper-slide">
+                                <figure><img src="./assets/image/properties/propertie-3.png" alt="Slide 3" /></figure>
+                                <div class="swiper_header">
+                                    <h2 class="h2">Chicago</h2>
+                                    <button class="p-base global_button"><span>+</span>Explore Project</button>
+                                </div>
+                                <span class="plus_icon"><img src="./assets/image/plus.svg" alt="plus icon"></span>
+                            </div>
+                            <div class="swiper-slide">
+                                <figure><img src="./assets/image/properties/propertie-4.png" alt="Slide 4" /></figure>
+                                <div class="swiper_header">
+                                    <h2 class="h2">Texas</h2>
+                                    <button class="p-base global_button"><span>+</span>Explore Project</button>
+                                </div>
+                                <span class="plus_icon"><img src="./assets/image/plus.svg" alt="plus icon"></span>
+                            </div>
+                            <div class="swiper-slide">
+                                <figure><img src="./assets/image/properties/propertie-5.png" alt="Slide 5" /></figure>
+                                <div class="swiper_header">
+                                    <h2 class="h2">Washington</h2>
+                                    <button class="p-base global_button"><span>+</span>Explore Project</button>
+                                </div>
+                                <span class="plus_icon"><img src="./assets/image/plus.svg" alt="plus icon"></span>
+                            </div>
+                            <div class="swiper-slide">
+                                <figure><img src="./assets/image/properties/propertie-6.jpg" alt="Slide 6" /></figure>
+                                <div class="swiper_header">
+                                    <h2 class="h2">California</h2>
+                                    <button class="p-base global_button"><span>+</span>Explore Project</button>
+                                </div>
+                                <span class="plus_icon"><img src="./assets/image/plus.svg" alt="plus icon"></span>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- All Review Slider section  -->
+        <section class="reviews_slider p-md">
+            <div class="container">
+            <div class="swiper reviews_mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="review flex_rev">
+                            <p>Supposing so be resolving breakfast am or perfectly. It drew a hill from me. Valley by oh
+                                twenty direct me so. Departure defective arranging rapturous did believe him all had
+                                supported. Family months lasted simple set nature vulgar him. Picture for attempt joy
+                                excited ten carried manners talking how.</p>
+                            <div class="review_footer">
+                                <p>Jenny Wilson, Architect at PlantLab</p>
+                                <p class="rating"><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <figure><img src="./assets/image/reviews/review-1 copy.png" /></figure>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review">
+                            <p>Fulfilled direction use continual set him propriety continued. Saw met applauded favorite
+                                deficient engrossed concealed and her. Concluded boy perpetual old supposing. Farther
+                                related bed and passage comfort civilly. Dash woods see frankness objection abilities
+                                hire alteration it favorable appearance up.</p>
+                            <div class="review_footer">
+                                <p>Larry Lawson, Agent at Squire</p>
+                                <p class="rating"><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <figure><img src="./assets/image/reviews/review-1.png" /></figure>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review flex_rev">
+                            <p>Supposing so be resolving breakfast am or perfectly. It drew a hill from me. Valley by oh
+                                twenty direct me so. Departure defective arranging rapturous did believe him all had
+                                supported. Family months lasted simple set nature vulgar him. Picture for attempt joy
+                                excited ten carried manners talking how.</p>
+                            <div class="review_footer">
+                                <p>Jenny Wilson, Architect at PlantLab</p>
+                                <p class="rating"><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <figure><img src="./assets/image/reviews/review-2.png" /></figure>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review">
+                            <p>Fulfilled direction use continual set him propriety continued. Saw met applauded favorite
+                                deficient engrossed concealed and her. Concluded boy perpetual old supposing. Farther
+                                related bed and passage comfort civilly. Dash woods see frankness objection abilities
+                                hire alteration it favorable appearance up.</p>
+                            <div class="review_footer">
+                                <p>Larry Lawson, Agent at Squire</p>
+                                <p class="rating"><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <figure><img src="./assets/image/reviews/review-3.png" /></figure>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review flex_rev">
+                            <p>Supposing so be resolving breakfast am or perfectly. It drew a hill from me. Valley by oh
+                                twenty direct me so. Departure defective arranging rapturous did believe him all had
+                                supported. Family months lasted simple set nature vulgar him. Picture for attempt joy
+                                excited ten carried manners talking how.</p>
+                            <div class="review_footer">
+                                <p>Jenny Wilson, Architect at PlantLab</p>
+                                <p class="rating"><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <figure><img src="./assets/image/reviews/review-4.png" /></figure>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review">
+                            <p>Fulfilled direction use continual set him propriety continued. Saw met applauded favorite
+                                deficient engrossed concealed and her. Concluded boy perpetual old supposing. Farther
+                                related bed and passage comfort civilly. Dash woods see frankness objection abilities
+                                hire alteration it favorable appearance up.</p>
+                            <div class="review_footer">
+                                <p>Larry Lawson, Agent at Squire</p>
+                                <p class="rating"><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <figure><img src="./assets/image/reviews/review-5.png" /></figure>
+                    </div>
+                    
+                    
+                    <div class="swiper-slide">
+                        <div class="review flex_rev">
+                            <p>Supposing so be resolving breakfast am or perfectly. It drew a hill from me. Valley by oh
+                                twenty direct me so. Departure defective arranging rapturous did believe him all had
+                                supported. Family months lasted simple set nature vulgar him. Picture for attempt joy
+                                excited ten carried manners talking how.</p>
+                            <div class="review_footer">
+                                <p>Jenny Wilson, Architect at PlantLab</p>
+                                <p class="rating"><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span
+                                        class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <figure><img src="./assets/image/reviews/review-2.png" /></figure>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+<!-- Brands Logos  -->
+        <section class="partnerships_section">
+            <div class="container">
+                <div class="header_wrapper">
+                    <p class="p-md">Empowering Growth Through Strong Partnerships</p>
+                </div>
+                <div class="brand-wrapper">
+
+                    <div class="brands-section">
+
+                        <div class="logo-stage-wrapper ">
+                            <div class="logo-stage topleft">
+                                <img src="./assets/brands/logo-1.svg" alt="Brand 1">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="brands-section">
+
+                        <div class="logo-stage-wrapper">
+                            <div class="logo-stage lefttop">
+                                <img src="./assets/brands/logo-2.svg" alt="Brand 1">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brands-section">
+
+                        <div class="logo-stage-wrapper">
+                            <div class="logo-stage righttobottom">
+                                <img src="./assets/brands/logo-3.svg" alt="Brand 1">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brands-section">
+
+                        <div class="logo-stage-wrapper">
+                            <div class="logo-stage lefttobottom">
+                                <img src="./assets/brands/logo-4.svg" alt="Brand 1">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brands-section">
+
+                        <div class="logo-stage-wrapper">
+                            <div class="logo-stage bottomtoright">
+                                <img src="./assets/brands/logo-5.svg" alt="Brand 1">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+<!-- contact Section  -->
+        <section class="contact-section">
+            <div class="contact-section_container">
+                <div class="header_container">
+                    <h2 class="h2-alt">Stay informed about upcoming listings that match your budget.</h2>
+                    <p class="p-md">Subscribe to be the first to know about my new listings!</p>
+                    <div class="experience_card_container">
+                        <div class="experience_card">
+                            <div>
+                                <h4 class="h4">25 Years</h4>
+                                <p class="p-sm">Of successful experience in trading</p>
+                                <img src="./assets/image/plus.svg" alt="plus Icon">
+                            </div>
+                        </div>
+                        <p>I want to
+                            <button class="global_button"><span>+</span>BUY</button>
+                            <button class="global_button"><span>+</span>SELL</button>
+                        </p>
+                    </div>
+                </div>
+                <form class="p-md">
+                    <input type="email" placeholder="Email" type="email" name="email" required />
+                    <input type="text" placeholder="Budget" type="budget" name="budget" required/>
+                    <button class="global_button"><span>+</span>submit</button>
+                </form>
+            </div>
+            <figure><img src="./assets/image/formBg.png" alt="background image"></figure>
+        </section>
+
+<!-- Get section  -->
+        <section class="get_started_section text-black">
+            <h2 class="h2-alt">Let’s Move Something Great Together</h2>
+            <span><img src="./assets/image/plusIcon.svg" alt=""></span>
+            <div class="get_started_container">
+                <button class="global_button"><span>+</span>Get Started Today</button>
+                <p class="p-md">Find your next home or connect with buyers who are already searching. Whether you're
+                    moving in or moving on, we’re here to make it effortless.</p>
+            </div>
+        </section>
+    </main>
+
+<!-- Footer Section  -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column order_2">
+                    <ul class="p-md">
+                        <li><strong>PROPERTIES</strong></li>
+                        <li>98 Hug × 26 Hug</li>
+                        <li>PROCESS</li>
+                        <li>+ADD PROPERTY</li>
+                        <li class="p-sm lowercase">Privacy Policy / Terms and Conditions</li>
+                    </ul>
+                </div>
+
+                <div class="footer-column p-md order_3">
+                    <p>(info)</p>
+                    <p>P: +44 (445) 578 996</p>
+                    <p>E: example@gmail.com</p>
+                    <p>A: 101 Days Rd, Grange QLD 4051</p>
+                </div>
+
+                <div class="footer-column footer-heading ">
+                    <h3 class="h2-alt">Built for Buyers.<br>Sent to You.</h3>
+                    <p class="p-base">
+                        Meant balls it if up doubt small purse. Required his you put the outlived answered position.
+                    </p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="example@gmail.com" />
+                        <button type="submit"><img src="./assets/image/rightArrow.svg" alt="right Arrow"></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer_line_container">
+
+                <div class="footer-bottom">
+                    <figure><a href="./index.html"><img src="./assets/image/nestora.svg" alt="logo"></a></figure>
+                    <div class="hr">
+                        <hr>
+                        <span class="p-base">1997</span>
+                    </div>
+                </div>
+                <p class="p-sm copyright">© Copyright 2025 NESTORA all rights reserved.</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./scripts/latest-properties.js"></script>
+    <script src="./scripts/script.js"></script>
+    <script src="./scripts/brand.js"></script>
+
+
+</body>
+
+</html>
